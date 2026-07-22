@@ -23,5 +23,6 @@ urlpatterns = [
     path("", views.home, name="home"),
     path('api/auth/',include('apps.accounts.urls')),
     path('api/companies/',include('apps.companies.urls')),
-    path('api/contacts/',include('apps.contacts.urls'))
+    path('api/contacts/',include('apps.contacts.urls')),
+    path('api/products/',include('apps.products.urls'))
 ]
